@@ -145,6 +145,7 @@ Official documentation, articles, tutorials, and talks on OpenClaw and proactive
 - [Anthropic: Building effective agents](https://www.anthropic.com/research/building-effective-agents) — Design patterns and best practices for AI agent systems.
 - [OpenAI: Function calling guide](https://platform.openai.com/docs/guides/function-calling) — How to connect language models to external tools.
 - [Model Context Protocol Spec](https://spec.modelcontextprotocol.io/) — Open standard for tool integration with AI models.
+- [ReMynd](https://remyndai.com) — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### Community Tutorials
 
